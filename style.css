@@ -115,8 +115,6 @@ section .sub { color: var(--soft); margin: 0 0 32px; }
   box-shadow: 0 10px 30px rgba(60, 40, 10, 0.18);
 }
 .app .icon svg { width: 150px; height: 150px; }
-.app .icon img { width: 100%; height: 100%; border-radius: inherit; display: block; }
-.app + .app { margin-top: 28px; }
 .app h3 { font-size: 30px; margin: 0 0 4px; }
 .badge {
   display: inline-block;
